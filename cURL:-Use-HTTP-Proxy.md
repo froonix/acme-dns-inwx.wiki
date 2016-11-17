@@ -1,6 +1,6 @@
 Create the file `~/.curlrc`:
 
-```
+```ini
 proxy = example.com:8080
 ```
 
