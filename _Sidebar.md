@@ -1,1 +1,1 @@
-Wanna help at the wiki? Open an issue to get write access!
+Wanna help at the wiki? Open a new issue to get write access!
