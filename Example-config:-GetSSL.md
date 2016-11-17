@@ -1,4 +1,4 @@
-Default config file for [GetSSL](https://github.com/srvrco/getssl): `~/.getssl/getssl.cfg`
+_Default location for [GetSSL](https://github.com/srvrco/getssl)'s config file: `~/.getssl/getssl.cfg`_
 
 Required minimal configuration to use this script:
 
