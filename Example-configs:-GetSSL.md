@@ -1,0 +1,19 @@
+Default config file for [GetSSL](https://github.com/srvrco/getssl): `~/.getssl/getssl.cfg`
+
+Required minimal configuration to use this script:
+
+```
+VALIDATE_VIA_DNS="true"
+DNS_ADD_COMMAND="$HOME/scripts/acme-dns-inwx --add"
+DNS_DEL_COMMAND="$HOME/scripts/acme-dns-inwx --del"
+```
+
+Recommended, but not required:
+
+```
+CHECK_ALL_AUTH_DNS="true"
+#AUTH_DNS_SERVER="ns.domrobot.com"
+
+DNS_WAIT=10
+DNS_EXTRA_WAIT=60
+```
