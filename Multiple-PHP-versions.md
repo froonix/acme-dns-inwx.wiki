@@ -1,6 +1,6 @@
 Sometimes it's required to call the PHP interpreter explicitly:
 
-```
+```bash
 php5 scripts/acme-dns-inwx --delete "example.com"
 php7.0 scripts/acme-dns-inwx --delete "example.com"
 ```
