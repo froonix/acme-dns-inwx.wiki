@@ -1,1 +1,1 @@
-Currently there's only one test script: `scripts/simple-test.sh`
+Currently there's only one test script: `tests/simple-test.sh`
