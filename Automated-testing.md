@@ -1,0 +1,1 @@
+Currently there's only one test script: `scripts/simple-test.sh`
