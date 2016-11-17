@@ -1,2 +1,1 @@
-***
-©2016 [acme-dns-inwx](https://github.com/froonix/acme-dns-inwx/wiki)
+© 2016 [acme-dns-inwx](https://github.com/froonix/acme-dns-inwx/wiki)
