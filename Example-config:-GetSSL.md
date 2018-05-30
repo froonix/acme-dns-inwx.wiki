@@ -11,8 +11,8 @@ DNS_DEL_COMMAND="$HOME/scripts/acme-dns-inwx --del"
 Recommended, but not required:
 
 ```bash
-CHECK_ALL_AUTH_DNS="true"
-#AUTH_DNS_SERVER="ns.domrobot.com"
+#CHECK_ALL_AUTH_DNS="true"
+AUTH_DNS_SERVER="ns.domrobot.com"
 
 DNS_WAIT=10
 DNS_EXTRA_WAIT=60
