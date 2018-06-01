@@ -5,7 +5,8 @@ Welcome to the acme-dns-inwx wiki!
 * [[HTTP proxy for cURL|cURL:-Use-HTTP-Proxy]]
 
 ### Usage Examples
-* [[GetSSL|Example config: GetSSL]]
+* [[acme.sh|Example config: acme.sh]]
+* [[getssl|Example config: getssl]]
 
 ## Pages for developers
 * [[Tests|Automated-testing]]
